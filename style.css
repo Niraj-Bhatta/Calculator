@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+  font-size: medium;
+}
+body {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(45deg, #857c6a 0%, #2c29c7 100%);
+}
+
+.calculator {
+  border: 1px solid #000;
+  padding: 20px;
+  border-radius: 10px;
+  background: transparent;
+  box-shadow: 0 3px 15px rgba(2, 2, 2, 1);
+}
+input {
+  width: 100%;
+  border: none;
+  padding: 20px;
+  margin: 10px;
+  background: transparent;
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 1);
+  font-size: 20px;
+  text-align: right;
+  color: #ffffffef;
+  cursor: pointer;
+}
+
+input::placeholder {
+  color: #ffffffef;
+}
+
+button {
+  border: none;
+  padding: 15px 20px;
+  margin: 10px;
+  width: 60px;
+  border-radius: 50px;
+  background: transparent;
+  box-shadow: -2px -2px 5px rgb(253, 243, 248);
+  color: #ffffffef;
+  cursor: pointer;
+}
+button:hover {
+  background: rgba(255, 255, 255, 0.2);
+  box-shadow: inset 2px 2px 5px rgb(253, 243, 248);
+}
+
+.equalto {
+  background-color: #ff9500;
+  color: #fff;
+}
+.operator {
+  background-color: #000;
+  color: #ffffffff;
+}
+.clear {
+  background-color: #ff9500;
+}
